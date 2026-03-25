@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "men": "Hommes",
+    "women": "Femmes",
+    "aiFeatures": "Fonctionnalités IA",
+    "help": "Aide",
+    "cart": "Panier",
+    "account": "Mon Compte",
+    "login": "Connexion",
+    "register": "Inscription"
+  },
+  "home": {
+    "hero": {
+      "title": "Explorez les Produits pour Adultes Propulsés par l'IA",
+      "subtitle": "Recommandations intelligentes, livraison discrète, qualité garantie",
+      "cta": "Acheter Maintenant"
+    },
+    "features": {
+      "title": "Pourquoi Nous Choisir",
+      "ai": "Recommandations IA Intelligentes",
+      "aiDesc": "L'IA recommande les meilleurs produits selon vos préférences",
+      "privacy": "Protection de la Vie Privée",
+      "privacyDesc": "Emballage discret pour protéger votre vie privée",
+      "quality": "Qualité Garantie",
+      "qualityDesc": "Tous les produits subissent des contrôles qualité stricts",
+      "shipping": "Livraison Mondiale",
+      "shippingDesc": "Livraison dans plus de 200 pays et régions"
+    },
+    "hotProducts": {
+      "title": "Produits Populaires"
+    },
+    "categories": {
+      "title": "Catégories Populaires",
+      "men": "Espace Hommes",
+      "women": "Espace Femmes",
+      "couples": "Espace Couples",
+      "accessories": "Accessoires"
+    }
+  },
+  "products": {
+    "title": "Tous les Produits",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "priceAsc": "Prix: Croissant",
+    "priceDesc": "Prix: Décroissant",
+    "newest": "Plus Récents",
+    "popular": "Plus Populaires",
+    "addToCart": "Ajouter au Panier",
+    "buyNow": "Acheter Maintenant",
+    "reviews": "Avis Clients",
+    "specifications": "Spécifications",
+    "description": "Description",
+    "relatedProducts": "Produits Associés"
+  },
+  "cart": {
+    "title": "Panier",
+    "empty": "Votre panier est vide",
+    "continueShopping": "Continuer vos Achats",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "total": "Total",
+    "checkout": "Passer la Commande",
+    "remove": "Supprimer",
+    "quantity": "Quantité"
+  },
+  "checkout": {
+    "title": "Paiement",
+    "shippingInfo": "Informations de Livraison",
+    "country": "Pays/Région",
+    "address": "Adresse",
+    "city": "Ville",
+    "postalCode": "Code Postal",
+    "phone": "Téléphone",
+    "payment": "Mode de Paiement",
+    "placeOrder": "Confirmer la Commande"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié?",
+    "noAccount": "Pas encore de compte?",
+    "hasAccount": "Déjà un compte?",
+    "loginWith": "Se connecter avec",
+    "google": "Google",
+    "twitter": "X/Twitter",
+    "wechat": "WeChat",
+    "emailRegister": "Inscription par Email",
+    "registerSuccess": "Inscription réussie! Vérifiez votre email",
+    "loginSuccess": "Connexion réussie"
+  },
+  "account": {
+    "title": "Mon Compte",
+    "orders": "Mes Commandes",
+    "addresses": "Adresses de Livraison",
+    "settings": "Paramètres du Compte",
+    "logout": "Déconnexion"
+  },
+
+  "ai": {
+    "title": "Fonctionnalités IA Intelligentes",
+    "recommendation": "Recommandations Intelligentes",
+    "recommendationDesc": "L'IA recommande les meilleurs produits selon votre historique",
+    "chatbot": "Service Client IA",
+    "chatbotDesc": "Service client intelligent 24/7 pour répondre à vos questions",
+    "sizeGuide": "Guide des Tailles Intelligent",
+    "sizeGuideDesc": "Recommande la meilleure taille selon vos mesures",
+    "moodAnalysis": "Analyse d'Humeur",
+    "moodAnalysisDesc": "Analyse vos préférences et fournit des suggestions personnalisées"
+  },
+  "help": {
+    "title": "Centre d'Aide",
+    "faq": "FAQ",
+    "shipping": "Livraison",
+    "returns": "Retours et Échanges",
+    "warranty": "Informations de Garantie",
+    "contact": "Nous Contacter"
+  },
+  "legal": {
+    "terms": "Conditions d'Utilisation",
+    "privacy": "Politique de Confidentialité",
+    "cookies": "Politique des Cookies",
+    "gpsr": "Sécurité des Produits UE (GPSR)"
+  },
+  "footer": {
+    "about": "À Propos",
+    "aboutText": "LibidAI s'engage à fournir des produits de haute qualité et des expériences d'achat intelligentes aux utilisateurs du monde entier.",
+    "customerService": "Service Client",
+    "legalInfo": "Informations Légales",
+    "followUs": "Suivez-nous",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "Entrez votre email",
+    "subscribe": "S'abonner",
+    "copyright": "© 2024 LibidAI. Tous droits réservés."
+  },
+  "language": {
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ja": "日本語",
+    "de": "Deutsch",
+    "th": "ไทย"
+  }
+}

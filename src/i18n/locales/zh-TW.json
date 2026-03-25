@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "首頁",
+    "products": "產品",
+    "men": "男士",
+    "women": "女士",
+    "aiFeatures": "AI功能",
+    "help": "幫助中心",
+    "cart": "購物車",
+    "account": "我的帳戶",
+    "login": "登入",
+    "register": "註冊"
+  },
+  "home": {
+    "hero": {
+      "title": "探索AI驅動的成人用品世界",
+      "subtitle": "智慧推薦，私密配送，品質保證",
+      "cta": "做問卷調查"
+    },
+    "features": {
+      "title": "為什麼選擇我們",
+      "ai": "AI智慧推薦",
+      "aiDesc": "基於您的偏好，AI為您精準推薦產品",
+      "privacy": "隱私保護",
+      "privacyDesc": "低調包裝，保護您的隱私",
+      "quality": "品質保證",
+      "qualityDesc": "所有產品經過嚴格品質檢測",
+      "shipping": "全球配送",
+      "shippingDesc": "支援全球200+國家和地區配送"
+    },
+    "hotProducts": {
+      "title": "熱門產品"
+    },
+    "categories": {
+      "title": "熱門分類",
+      "men": "男士專區",
+      "women": "女士專區",
+      "couples": "情侶專區",
+      "accessories": "配件周邊"
+    }
+  },
+  "products": {
+    "title": "全部產品",
+    "filter": "篩選",
+    "sort": "排序",
+    "priceAsc": "價格從低到高",
+    "priceDesc": "價格從高到低",
+    "newest": "最新上架",
+    "popular": "熱門推薦",
+    "addToCart": "加入購物車",
+    "buyNow": "立即購買",
+    "reviews": "用戶評價",
+    "specifications": "產品規格",
+    "description": "產品詳情",
+    "relatedProducts": "相關產品"
+  },
+  "cart": {
+    "title": "購物車",
+    "empty": "購物車是空的",
+    "continueShopping": "繼續購物",
+    "subtotal": "小計",
+    "shipping": "運費",
+    "total": "總計",
+    "checkout": "結算",
+    "remove": "移除",
+    "quantity": "數量"
+  },
+  "checkout": {
+    "title": "結算",
+    "shippingInfo": "配送資訊",
+    "country": "國家/地區",
+    "address": "地址",
+    "city": "城市",
+    "postalCode": "郵遞區號",
+    "phone": "電話",
+    "payment": "支付方式",
+    "placeOrder": "確認訂單"
+  },
+  "auth": {
+    "login": "登入",
+    "register": "註冊",
+    "email": "電子郵件",
+    "verificationCode": "驗證碼",
+    "sendCode": "獲取驗證碼",
+    "password": "密碼",
+    "confirmPassword": "確認密碼",
+    "forgotPassword": "忘記密碼？",
+    "noAccount": "還沒有帳戶？",
+    "hasAccount": "已有帳戶？",
+    "loginWith": "使用以下方式登入",
+    "google": "Google登入",
+    "twitter": "X/Twitter登入",
+    "wechat": "微信登入",
+    "emailRegister": "郵箱註冊",
+    "registerSuccess": "註冊成功！請查收驗證郵件",
+    "loginSuccess": "登入成功"
+  },
+  "account": {
+    "title": "我的帳戶",
+    "orders": "我的訂單",
+    "addresses": "收貨地址",
+    "settings": "帳戶設定",
+    "logout": "登出"
+  },
+
+  "ai": {
+    "title": "AI智慧功能",
+    "recommendation": "智慧推薦",
+    "recommendationDesc": "基於您的瀏覽歷史和偏好，AI為您推薦最適合的產品",
+    "chatbot": "AI客服",
+    "chatbotDesc": "24/7智慧客服，隨時解答您的問題",
+    "sizeGuide": "智慧尺寸推薦",
+    "sizeGuideDesc": "根據您的身體數據，推薦最合適的尺寸",
+    "moodAnalysis": "情緒分析",
+    "moodAnalysisDesc": "分析您的偏好，提供個人化建議"
+  },
+  "help": {
+    "title": "幫助中心",
+    "faq": "常見問題",
+    "shipping": "物流配送",
+    "returns": "退換貨政策",
+    "warranty": "保修資訊",
+    "contact": "聯繫我們"
+  },
+  "legal": {
+    "terms": "服務條款",
+    "privacy": "隱私政策",
+    "cookies": "Cookie政策",
+    "gpsr": "歐盟產品安全(GPSR)"
+  },
+  "footer": {
+    "about": "關於我們",
+    "aboutText": "LibidAI致力於為全球用戶提供高品質的成人用品和智慧購物體驗。",
+    "customerService": "客戶服務",
+    "legalInfo": "法律資訊",
+    "followUs": "關注我們",
+    "newsletter": "訂閱資訊",
+    "newsletterPlaceholder": "輸入您的郵箱",
+    "subscribe": "訂閱",
+    "copyright": "© 2024 LibidAI. 保留所有權利。"
+  },
+  "language": {
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ja": "日本語",
+    "de": "Deutsch",
+    "th": "ไทย"
+  },
+  "survey": {
+    "title": "用戶問卷調查",
+    "genderSelect": "請選擇您的性別",
+    "male": "男士",
+    "female": "女士",
+    "maleTitle": "男士問卷調查",
+    "femaleTitle": "女士問卷調查",
+    "intro": "讓我們更了解你，更懂你。此問卷共9題，預計耗時1分鐘，感謝您的真實填寫，填寫提交結束後，您將獲得一張價值20美金的代金券，可在6個月內的站內進行消費！",
+    "basicInfo": "一、基礎資訊（匿名可選）",
+    "ageRange": "您的年齡段",
+    "maritalStatus": "您的婚姻/情感狀態",
+    "relationshipStatus": "情感狀態",
+    "productPreferences": "二、產品偏好調查",
+    "usagePreferences": "二、使用與偏好調查",
+    "usageExperience": "您是否使用/考慮過成人玩具",
+    "productTypes": "您更偏好哪種類型的成人玩具",
+    "aiInteraction": "您對智能情趣玩具的app互動更偏愛",
+    "purchaseFactors": "選購玩具時，您最看重哪些因素",
+    "purchaseChannels": "您偏好的購買渠道",
+    "priceAcceptance": "三、價格接受度調查",
+    "priceRange": "對於優質AI成人情趣玩具，您可接受的定價",
+    "femalePriceRange": "對於功能較多、中高端、智能互動款，您能接受的單價",
+    "premiumWillingness": "您是否願意為智能化、品牌、材質、靜音、智能功能支付溢價",
+    "otherSuggestions": "您的其他建議/需求（選填）",
+    "femaleOtherSuggestions": "您對情趣玩具還有哪些期待、顧慮或建議？",
+    "multipleChoice": "可多選",
+    "limit3": "限選3項",
+    "optional": "選填",
+    "submit": "提交問卷",
+    "successTitle": "提交成功！",
+    "successMessage": "感謝您的參與！您將獲得一張價值20美金的代金券，可在6個月內的站內進行消費。",
+    "backHome": "返回首頁"
+  }
+}

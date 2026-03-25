@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "products": "製品",
+    "men": "メンズ",
+    "women": "レディース",
+    "aiFeatures": "AI機能",
+    "help": "ヘルプ",
+    "cart": "カート",
+    "account": "マイアカウント",
+    "login": "ログイン",
+    "register": "登録"
+  },
+  "home": {
+    "hero": {
+      "title": "AI搭載アダルト製品の世界を探索",
+      "subtitle": "スマートおすすめ、秘密配送、品質保証",
+      "cta": "今すぐ購入"
+    },
+    "features": {
+      "title": "選ばれる理由",
+      "ai": "AIスマートおすすめ",
+      "aiDesc": "AIがあなたの好みに基づいて最適な製品をおすすめ",
+      "privacy": "プライバシー保護",
+      "privacyDesc": "目立たない梱包でプライバシーを保護",
+      "quality": "品質保証",
+      "qualityDesc": "全製品が厳格な品質検査を実施",
+      "shipping": "世界中に配送",
+      "shippingDesc": "200以上の国と地域に配送可能"
+    },
+    "hotProducts": {
+      "title": "人気製品"
+    },
+    "categories": {
+      "title": "人気カテゴリー",
+      "men": "メンズゾーン",
+      "women": "レディースゾーン",
+      "couples": "カップルゾーン",
+      "accessories": "アクセサリー"
+    }
+  },
+  "products": {
+    "title": "全製品",
+    "filter": "フィルター",
+    "sort": "並び替え",
+    "priceAsc": "価格が安い順",
+    "priceDesc": "価格が高い順",
+    "newest": "新着順",
+    "popular": "人気順",
+    "addToCart": "カートに入れる",
+    "buyNow": "今すぐ購入",
+    "reviews": "カスタマーレビュー",
+    "specifications": "仕様",
+    "description": "説明",
+    "relatedProducts": "関連製品"
+  },
+  "cart": {
+    "title": "ショッピングカート",
+    "empty": "カートは空です",
+    "continueShopping": "買い物を続ける",
+    "subtotal": "小計",
+    "shipping": "送料",
+    "total": "合計",
+    "checkout": "レジに進む",
+    "remove": "削除",
+    "quantity": "数量"
+  },
+  "checkout": {
+    "title": "お支払い",
+    "shippingInfo": "配送情報",
+    "country": "国/地域",
+    "address": "住所",
+    "city": "都市",
+    "postalCode": "郵便番号",
+    "phone": "電話番号",
+    "payment": "支払い方法",
+    "placeOrder": "注文を確定"
+  },
+  "auth": {
+    "login": "ログイン",
+    "register": "登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "confirmPassword": "パスワード確認",
+    "forgotPassword": "パスワードをお忘れですか？",
+    "noAccount": "アカウントをお持ちでないですか？",
+    "hasAccount": "すでにアカウントをお持ちですか？",
+    "loginWith": "ログイン方法",
+    "google": "Googleでログイン",
+    "twitter": "X/Twitterでログイン",
+    "wechat": "WeChatでログイン",
+    "emailRegister": "メールで登録",
+    "registerSuccess": "登録完了！確認メールをご確認ください",
+    "loginSuccess": "ログイン成功"
+  },
+  "account": {
+    "title": "マイアカウント",
+    "orders": "注文履歴",
+    "addresses": "配送先住所",
+    "settings": "アカウント設定",
+    "logout": "ログアウト"
+  },
+
+  "ai": {
+    "title": "AIスマート機能",
+    "recommendation": "スマートおすすめ",
+    "recommendationDesc": "AIが閲覧履歴と好みに基づいて最適な製品をおすすめ",
+    "chatbot": "AIカスタマーサービス",
+    "chatbotDesc": "24時間365日、いつでも質問にお答えするスマートサービス",
+    "sizeGuide": "スマートサイズガイド",
+    "sizeGuideDesc": "身体サイズに基づいて最適なサイズをおすすめ",
+    "moodAnalysis": "ムード分析",
+    "moodAnalysisDesc": "好みを分析してパーソナライズされた提案を提供"
+  },
+  "help": {
+    "title": "ヘルプセンター",
+    "faq": "よくある質問",
+    "shipping": "配送について",
+    "returns": "返品・交換",
+    "warranty": "保証情報",
+    "contact": "お問い合わせ"
+  },
+  "legal": {
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "cookies": "Cookieポリシー",
+    "gpsr": "EU製品安全(GPSR)"
+  },
+  "footer": {
+    "about": "私たちについて",
+    "aboutText": "LibidAIは世界中のユーザーに高品質なアダルト製品とスマートなショッピング体験を提供することに取り組んでいます。",
+    "customerService": "カスタマーサービス",
+    "legalInfo": "法的情報",
+    "followUs": "フォローする",
+    "newsletter": "ニュースレター",
+    "newsletterPlaceholder": "メールアドレスを入力",
+    "subscribe": "購読する",
+    "copyright": "© 2024 LibidAI. 全著作権所有。"
+  },
+  "language": {
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ja": "日本語",
+    "de": "Deutsch",
+    "th": "ไทย"
+  }
+}

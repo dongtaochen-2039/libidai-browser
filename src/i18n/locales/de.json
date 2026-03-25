@@ -1,0 +1,150 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "products": "Produkte",
+    "men": "Herren",
+    "women": "Damen",
+    "aiFeatures": "KI-Funktionen",
+    "help": "Hilfe",
+    "cart": "Warenkorb",
+    "account": "Mein Konto",
+    "login": "Anmelden",
+    "register": "Registrieren"
+  },
+  "home": {
+    "hero": {
+      "title": "Entdecken Sie KI-gestützte Erotikprodukte",
+      "subtitle": "Intelligente Empfehlungen, diskreter Versand, Qualität garantiert",
+      "cta": "Jetzt einkaufen"
+    },
+    "features": {
+      "title": "Warum uns wählen",
+      "ai": "KI-Smart-Empfehlungen",
+      "aiDesc": "KI empfiehlt die besten Produkte basierend auf Ihren Vorlieben",
+      "privacy": "Datenschutz",
+      "privacyDesc": "Diskrete Verpackung zum Schutz Ihrer Privatsphäre",
+      "quality": "Qualität garantiert",
+      "qualityDesc": "Alle Produkte durchlaufen strenge Qualitätskontrollen",
+      "shipping": "Weltweiter Versand",
+      "shippingDesc": "Versand in über 200 Länder und Regionen"
+    },
+    "hotProducts": {
+      "title": "Beliebte Produkte"
+    },
+    "categories": {
+      "title": "Beliebte Kategorien",
+      "men": "Herrenbereich",
+      "women": "Damenbereich",
+      "couples": "Paarbereich",
+      "accessories": "Accessoires"
+    }
+  },
+  "products": {
+    "title": "Alle Produkte",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "priceAsc": "Preis: aufsteigend",
+    "priceDesc": "Preis: absteigend",
+    "newest": "Neueste",
+    "popular": "Beliebteste",
+    "addToCart": "In den Warenkorb",
+    "buyNow": "Jetzt kaufen",
+    "reviews": "Kundenbewertungen",
+    "specifications": "Spezifikationen",
+    "description": "Beschreibung",
+    "relatedProducts": "Ähnliche Produkte"
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "empty": "Ihr Warenkorb ist leer",
+    "continueShopping": "Weiter einkaufen",
+    "subtotal": "Zwischensumme",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "checkout": "Zur Kasse",
+    "remove": "Entfernen",
+    "quantity": "Menge"
+  },
+  "checkout": {
+    "title": "Kasse",
+    "shippingInfo": "Versandinformationen",
+    "country": "Land/Region",
+    "address": "Adresse",
+    "city": "Stadt",
+    "postalCode": "Postleitzahl",
+    "phone": "Telefon",
+    "payment": "Zahlungsmethode",
+    "placeOrder": "Bestellung aufgeben"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "forgotPassword": "Passwort vergessen?",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?",
+    "loginWith": "Anmelden mit",
+    "google": "Google",
+    "twitter": "X/Twitter",
+    "wechat": "WeChat",
+    "emailRegister": "E-Mail-Registrierung",
+    "registerSuccess": "Registrierung erfolgreich! Bitte überprüfen Sie Ihre E-Mail",
+    "loginSuccess": "Anmeldung erfolgreich"
+  },
+  "account": {
+    "title": "Mein Konto",
+    "orders": "Meine Bestellungen",
+    "addresses": "Lieferadressen",
+    "settings": "Kontoeinstellungen",
+    "logout": "Abmelden"
+  },
+
+  "ai": {
+    "title": "KI-Smart-Funktionen",
+    "recommendation": "Intelligente Empfehlungen",
+    "recommendationDesc": "KI empfiehlt Produkte basierend auf Ihrem Verlauf und Vorlieben",
+    "chatbot": "KI-Kundenservice",
+    "chatbotDesc": "24/7 intelligenter Kundenservice für Ihre Fragen",
+    "sizeGuide": "Intelligente Größenberatung",
+    "sizeGuideDesc": "Empfiehlt die beste Größe basierend auf Ihren Maßen",
+    "moodAnalysis": "Stimmungsanalyse",
+    "moodAnalysisDesc": "Analysiert Ihre Vorlieben und liefert personalisierte Vorschläge"
+  },
+  "help": {
+    "title": "Hilfezentrum",
+    "faq": "FAQ",
+    "shipping": "Versand & Lieferung",
+    "returns": "Rückgabe & Umtausch",
+    "warranty": "Garantieinformationen",
+    "contact": "Kontakt"
+  },
+  "legal": {
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutzrichtlinie",
+    "cookies": "Cookie-Richtlinie",
+    "gpsr": "EU-Produktsicherheit (GPSR)"
+  },
+  "footer": {
+    "about": "Über uns",
+    "aboutText": "LibidAI verpflichtet sich, hochwertige Erotikprodukte und intelligente Einkaufserlebnisse für Nutzer weltweit anzubieten.",
+    "customerService": "Kundenservice",
+    "legalInfo": "Rechtliche Informationen",
+    "followUs": "Folgen Sie uns",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "E-Mail eingeben",
+    "subscribe": "Abonnieren",
+    "copyright": "© 2024 LibidAI. Alle Rechte vorbehalten."
+  },
+  "language": {
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ja": "日本語",
+    "de": "Deutsch",
+    "th": "ไทย"
+  }
+}

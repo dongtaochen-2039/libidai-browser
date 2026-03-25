@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "men": "Men",
+    "women": "Women",
+    "aiFeatures": "AI Features",
+    "help": "Help",
+    "cart": "Cart",
+    "account": "My Account",
+    "login": "Login",
+    "register": "Register"
+  },
+  "home": {
+    "hero": {
+      "title": "Explore AI-Powered Adult Products",
+      "subtitle": "Smart recommendations, discreet shipping, quality guaranteed",
+      "cta": "Shop Now"
+    },
+    "features": {
+      "title": "Why Choose Us",
+      "ai": "AI Smart Recommendations",
+      "aiDesc": "AI recommends the best products based on your preferences",
+      "privacy": "Privacy Protection",
+      "privacyDesc": "Discreet packaging to protect your privacy",
+      "quality": "Quality Guaranteed",
+      "qualityDesc": "All products undergo strict quality inspection",
+      "shipping": "Global Shipping",
+      "shippingDesc": "Shipping to 200+ countries and regions worldwide"
+    },
+    "hotProducts": {
+      "title": "Hot Products"
+    },
+    "categories": {
+      "title": "Popular Categories",
+      "men": "Men's Zone",
+      "women": "Women's Zone",
+      "couples": "Couples Zone",
+      "accessories": "Accessories"
+    }
+  },
+  "products": {
+    "title": "All Products",
+    "filter": "Filter",
+    "sort": "Sort",
+    "priceAsc": "Price: Low to High",
+    "priceDesc": "Price: High to Low",
+    "newest": "Newest",
+    "popular": "Most Popular",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "reviews": "Customer Reviews",
+    "specifications": "Specifications",
+    "description": "Description",
+    "relatedProducts": "Related Products"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "quantity": "Quantity"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingInfo": "Shipping Information",
+    "country": "Country/Region",
+    "address": "Address",
+    "city": "City",
+    "postalCode": "Postal Code",
+    "phone": "Phone",
+    "payment": "Payment Method",
+    "placeOrder": "Place Order"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "verificationCode": "Verification Code",
+    "sendCode": "Get Code",
+    "getVerificationCode": "Get Code",
+    "enterVerificationCode": "Enter verification code",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginWith": "Login with",
+    "google": "Google Login",
+    "twitter": "X/Twitter Login",
+    "wechat": "WeChat Login",
+    "emailRegister": "Email Registration",
+    "registerSuccess": "Registration successful! Please check your email for verification",
+    "loginSuccess": "Login successful",
+    "acceptTerms": "I have read and accept the terms of service and",
+    "privacyPolicy": "privacy policy"
+  },
+  "account": {
+    "title": "My Account",
+    "orders": "My Orders",
+    "addresses": "Shipping Addresses",
+    "settings": "Account Settings",
+    "logout": "Logout"
+  },
+
+  "ai": {
+    "title": "AI Smart Features",
+    "recommendation": "Smart Recommendations",
+    "recommendationDesc": "AI recommends the best products based on your browsing history and preferences",
+    "chatbot": "AI Customer Service",
+    "chatbotDesc": "24/7 intelligent customer service to answer your questions anytime",
+    "sizeGuide": "Smart Size Guide",
+    "sizeGuideDesc": "Recommend the best size based on your body measurements",
+    "moodAnalysis": "Mood Analysis",
+    "moodAnalysisDesc": "Analyze your preferences and provide personalized suggestions"
+  },
+  "help": {
+    "title": "Help Center",
+    "faq": "FAQ",
+    "shipping": "Shipping & Delivery",
+    "returns": "Returns & Exchanges",
+    "warranty": "Warranty Information",
+    "contact": "Contact Us"
+  },
+  "legal": {
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "gpsr": "EU Product Safety (GPSR)"
+  },
+  "footer": {
+    "about": "About Us",
+    "aboutText": "LibidAI is committed to providing high-quality adult products and smart shopping experiences to users worldwide.",
+    "customerService": "Customer Service",
+    "legalInfo": "Legal Information",
+    "followUs": "Follow Us",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "copyright": "© 2024 LibidAI. All rights reserved."
+  },
+  "language": {
+    "zhCN": "简体中文",
+    "zhTW": "繁體中文",
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ja": "日本語",
+    "de": "Deutsch",
+    "th": "ไทย"
+  }
+}
